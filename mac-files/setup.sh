@@ -499,8 +499,15 @@ Still to install by hand (not automated by this script):
       dotnet tool install -g questpdf.previewer
   - Spec Kit CLI:
       uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
-  - Rider (from JetBrains Toolbox)
-  - goplaces (third-party tap, needs an explicit trust step):
+  - Python 3.13:
+      pyenv install 3.13
+  - Rider, dotMemory, dotTrace (from JetBrains Toolbox)
+  - Tools from third-party taps (Homebrew needs an explicit trust step per tap):
+      brew trust hashicorp/tap && brew install hashicorp/tap/terraform
+      brew trust azure/azd && brew install azure/azd/azd
       brew trust openclaw/tap && brew install openclaw/tap/goplaces
+      brew trust steipete/tap && brew install steipete/tap/gifgrep steipete/tap/remindctl
+      brew trust antoniorodr/memo && brew install antoniorodr/memo/memo
+      brew trust yakitrak/yakitrak && brew install yakitrak/yakitrak/notesmd-cli
   - Other apps: Air, Delta, OpenBot, 8BitDo Firmware Updater
 EOF
