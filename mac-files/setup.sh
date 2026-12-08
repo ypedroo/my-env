@@ -3,7 +3,7 @@
 # Mac Setup Script
 # Author: Ynoa Pedro
 # Description: Automated setup script for a macOS development environment
-# Version: 1.3.0
+# Version: 1.3.1
 # Last Updated: December 8, 2026
 
 set -euo pipefail
@@ -141,23 +141,29 @@ install_optional() {
     install_if_not_exists "$@" || echo "Warning: could not install $1; skipping it and continuing"
 }
 
+# Prints the brew executable: the one on PATH, or one in Homebrew's standard
+# locations (a terminal opened before Homebrew was installed has no brew on PATH).
+find_brew() {
+    local candidate
+    for candidate in "$(command -v brew || true)" /opt/homebrew/bin/brew /usr/local/bin/brew; do
+        if [[ -n "$candidate" && -x "$candidate" ]]; then
+            print -r -- "$candidate"
+            return 0
+        fi
+    done
+    return 1
+}
+
 ensure_homebrew() {
-    if ! command -v brew >/dev/null 2>&1; then
+    local brew_bin
+    brew_bin="$(find_brew || true)"
+    if [[ -z "$brew_bin" ]]; then
         echo "Homebrew is not installed. Installing it now..."
         /bin/bash -c "$(curl --fail --silent --show-error --location https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" \
             || die "Homebrew installation"
+        brew_bin="$(find_brew || true)"
     fi
-
-    local brew_bin
-    brew_bin="$(command -v brew || true)"
-    if [[ -z "$brew_bin" ]]; then
-        if [[ "$(uname -m)" == arm64 && -x /opt/homebrew/bin/brew ]]; then
-            brew_bin=/opt/homebrew/bin/brew
-        elif [[ -x /usr/local/bin/brew ]]; then
-            brew_bin=/usr/local/bin/brew
-        fi
-    fi
-    [[ -x "$brew_bin" ]] || die "Homebrew is installed but brew is not available on PATH"
+    [[ -n "$brew_bin" ]] || die "Homebrew was installed but brew was not found in /opt/homebrew/bin or /usr/local/bin"
 
     eval "$("$brew_bin" shellenv)"
     local shellenv_line="eval \"\$(${brew_bin} shellenv)\""
@@ -167,13 +173,14 @@ ensure_homebrew() {
 }
 
 preflight_homebrew() {
-    local brew_prefix brew_cache path
+    # Not named "path": in zsh that is tied to PATH, and a local one empties PATH.
+    local brew_prefix brew_cache dir
     brew_prefix="$(brew --prefix)"
     brew_cache="$(brew --cache)"
 
-    for path in "$brew_prefix" "$brew_prefix/Cellar" "$brew_prefix/Caskroom" "$brew_cache"; do
-        if [[ -e "$path" && ! -w "$path" ]]; then
-            die "Homebrew path is not writable: $path. Fix ownership/permissions, then rerun."
+    for dir in "$brew_prefix" "$brew_prefix/Cellar" "$brew_prefix/Caskroom" "$brew_cache"; do
+        if [[ -e "$dir" && ! -w "$dir" ]]; then
+            die "Homebrew path is not writable: $dir. Fix ownership/permissions, then rerun."
         fi
     done
 
@@ -328,8 +335,12 @@ EOF
 TMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/mac-setup.XXXXXX")"
 trap '[[ -n "$TMP_DIR" && -d "$TMP_DIR" ]] && rm -rf "$TMP_DIR"' EXIT
 
+# Always runs, even when resuming: it is a no-op if Homebrew is installed, and
+# it puts brew on PATH for this run (a resumed run may start from a terminal
+# opened before Homebrew existed).
+ensure_homebrew
+
 if should_run 1; then
-    ensure_homebrew
     preflight_homebrew
     save_progress 1
 fi
