@@ -20,6 +20,7 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - Obsidian
   - Windows App
   - LazyDocker
+  - iStat Menus
   - Claude
   - ChatGPT
 

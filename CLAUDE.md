@@ -58,7 +58,7 @@ The setup scripts support selective installation:
 ### General Tools
 - Browsers: Chrome, Edge
 - Productivity: Notion, Obsidian, Bitwarden, Raycast, Rectangle, Bartender
-- Utilities: Neofetch, Btop, LazyDocker
+- Utilities: Neofetch, Btop, LazyDocker, iStat Menus
 - AI Assistants: Claude, ChatGPT
 
 ### Development Tools
