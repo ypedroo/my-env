@@ -62,7 +62,7 @@ The setup scripts support selective installation:
 - AI Assistants: Claude, ChatGPT
 
 ### Development Tools
-- IDEs/Editors: VS Code, Neovim, Zed, OpenCode, JetBrains Toolbox
+- IDEs/Editors: VS Code, Neovim, Zed, JetBrains Toolbox
 - Runtimes: .NET LTS, Node.js (via NVM), Python
 - Tools: Docker, Postman, Yarn, Claude Code
 

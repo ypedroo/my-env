@@ -39,7 +39,6 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - Neovim
   - Zed
   - Postman
-  - OpenCode
   - Claude Code
 
 - ☁️ Cloud Tools
