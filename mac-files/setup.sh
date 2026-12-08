@@ -479,3 +479,28 @@ Next steps:
   2. Set GIT_USER_NAME and GIT_USER_EMAIL if Git identity was not configured.
   3. Log in to installed applications.
 EOF
+
+cat <<'EOF'
+
+Still to install by hand (not automated by this script):
+  - Microsoft Word, Excel, PowerPoint:
+      brew install --cask microsoft-word microsoft-excel microsoft-powerpoint
+  - Xcode (App Store)
+  - App Store apps: Amphetamine, Command X, PDFgear, Goodnotes, DaVinci Resolve,
+    CleanMyKeyboard, Menu World Time, HP Smart, AdBlock, PiPifier,
+    Refined GitHub, Playlisty
+  - A JDK:
+      brew install --cask temurin
+  - A Node version:
+      nvm install --lts
+  - .NET global tools:
+      dotnet tool install -g dotnet-ef
+      dotnet tool install -g swashbuckle.aspnetcore.cli
+      dotnet tool install -g questpdf.previewer
+  - Spec Kit CLI:
+      uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+  - Rider (from JetBrains Toolbox)
+  - goplaces (third-party tap, needs an explicit trust step):
+      brew trust openclaw/tap && brew install openclaw/tap/goplaces
+  - Other apps: Air, Delta, OpenBot, 8BitDo Firmware Updater
+EOF

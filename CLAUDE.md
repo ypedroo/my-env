@@ -79,6 +79,7 @@ The setup scripts support selective installation:
 - **Theme**: Powerlevel10k
 - **Plugins**: Autosuggestions, Syntax Highlighting
 - **Fonts**: MesloLGS NF, JetBrainsMono Nerd Font
+- **Manual installs**: the macOS script ends by printing a reminder list of things it does not automate (App Store apps, Office, JDK, Node version, .NET global tools)
 
 ## Git Configuration
 
