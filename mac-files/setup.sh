@@ -362,7 +362,6 @@ if should_run 4 && [[ "$INSTALL_GENERAL" == true ]]; then
     install_if_not_exists bitwarden cask
     install_if_not_exists btop
     install_if_not_exists ghostty cask
-    install_if_not_exists iterm2 cask
     install_if_not_exists raycast cask
     install_if_not_exists microsoft-outlook cask
     install_if_not_exists fastfetch
@@ -453,7 +452,7 @@ fi
 if should_run 7 && [[ "$INSTALL_SHELL" == true ]]; then
     echo "=== Configuring Shell Environment ==="
     # Nerd Fonts the prompt and terminal configs rely on:
-    # MesloLGS NF (Powerlevel10k, iTerm2) and JetBrainsMono Nerd Font (Ghostty, VS Code, Zed)
+    # MesloLGS NF (Powerlevel10k's recommended font) and JetBrainsMono Nerd Font (Ghostty, VS Code, Zed)
     install_if_not_exists font-meslo-for-powerlevel10k cask
     install_if_not_exists font-jetbrains-mono-nerd-font cask
     install_if_not_exists starship
