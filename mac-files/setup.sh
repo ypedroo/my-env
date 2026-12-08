@@ -135,6 +135,12 @@ install_if_not_exists() {
     fi
 }
 
+# For packages Homebrew has deprecated: once they are disabled upstream the
+# install fails, and that should not abort the whole setup.
+install_optional() {
+    install_if_not_exists "$@" || echo "Warning: could not install $1; skipping it and continuing"
+}
+
 ensure_homebrew() {
     if ! command -v brew >/dev/null 2>&1; then
         echo "Homebrew is not installed. Installing it now..."
@@ -369,6 +375,23 @@ if should_run 4 && [[ "$INSTALL_GENERAL" == true ]]; then
     install_if_not_exists istat-menus cask
     install_if_not_exists claude cask
     install_if_not_exists chatgpt cask
+    install_if_not_exists betterdisplay cask
+    install_if_not_exists localsend cask
+    install_if_not_exists obs cask
+    install_if_not_exists vlc cask
+    install_if_not_exists insync cask
+    install_if_not_exists daisydisk cask
+    install_if_not_exists macs-fan-control cask
+    install_if_not_exists logi-options+ cask
+    install_if_not_exists wispr-flow cask
+    install_if_not_exists ticktick cask
+    install_if_not_exists maccy cask
+    install_if_not_exists the-unarchiver cask
+    install_if_not_exists tailscale-app cask
+    install_if_not_exists bitwarden-cli
+    install_if_not_exists mole
+    install_if_not_exists wimlib
+    install_optional speedtest-cli
     save_progress 4
 elif should_run 4; then
     save_progress 4
@@ -379,6 +402,7 @@ if should_run 5 && [[ "$INSTALL_COMM" == true ]]; then
     install_if_not_exists discord cask
     install_if_not_exists slack cask
     install_if_not_exists microsoft-teams cask
+    install_if_not_exists telegram cask
     save_progress 5
 elif should_run 5; then
     save_progress 5
@@ -397,8 +421,30 @@ if should_run 6 && [[ "$INSTALL_DEV" == true ]]; then
     install_if_not_exists postman cask
     install_if_not_exists zed cask
     install_if_not_exists claude-code cask
+    install_if_not_exists codex cask
+    install_if_not_exists grok-build-app cask # Cursor; Homebrew renamed the cask from "cursor"
+    install_if_not_exists sublime-text cask
+    install_if_not_exists github cask
+    install_if_not_exists dbeaver-community cask
+    install_if_not_exists bruno cask
+    install_if_not_exists rapidapi cask
+    install_if_not_exists drawio cask
+    install_if_not_exists figma cask
+    install_if_not_exists gh
+    install_if_not_exists fzf
+    install_if_not_exists tmux
+    install_if_not_exists lazygit
+    install_if_not_exists powershell
+    install_if_not_exists rust
+    install_if_not_exists uv
+    install_if_not_exists pyenv
+    install_optional python@3.10
+    install_if_not_exists minikube
+    install_if_not_exists k6
     install_aws_cli
     install_if_not_exists azure-cli
+    install_if_not_exists aztfexport
+    install_if_not_exists gcloud-cli cask
     save_progress 6
 elif should_run 6; then
     save_progress 6

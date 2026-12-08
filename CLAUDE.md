@@ -57,20 +57,21 @@ The setup scripts support selective installation:
 
 ### General Tools
 - Browsers: Chrome, Edge
-- Productivity: Notion, Obsidian, Bitwarden, Raycast, Rectangle, Bartender
-- Utilities: Neofetch, Btop, LazyDocker, iStat Menus
+- Productivity: Notion, Obsidian, Bitwarden, Raycast, Rectangle, Bartender, TickTick, Maccy, Wispr Flow
+- Utilities: Neofetch, Btop, LazyDocker, iStat Menus, BetterDisplay, DaisyDisk, Macs Fan Control, Logi Options+, The Unarchiver, Tailscale, LocalSend, Insync, Mole, wimlib, speedtest-cli, Bitwarden CLI
+- Media: OBS, VLC
 - AI Assistants: Claude, ChatGPT
 
 ### Development Tools
-- IDEs/Editors: VS Code, Neovim, Zed, JetBrains Toolbox
-- Runtimes: .NET LTS, Node.js (via NVM), Python
-- Tools: Docker, Postman, Yarn, Claude Code
+- IDEs/Editors: VS Code, Neovim, Zed, Cursor, Sublime Text, JetBrains Toolbox
+- Runtimes: .NET LTS, Node.js (via NVM), Python (pyenv, uv, Python 3.10), Rust, PowerShell
+- Tools: Docker, Postman, Yarn, Claude Code, Codex CLI, GitHub CLI, GitHub Desktop, DBeaver, Bruno, RapidAPI, draw.io, Figma, fzf, tmux, lazygit, minikube, k6
 
 ### Communication Tools
-- Discord, Slack, Microsoft Teams
+- Discord, Slack, Microsoft Teams, Telegram
 
 ### Cloud Tools
-- AWS CLI, Azure CLI
+- AWS CLI, Azure CLI, aztfexport, Google Cloud CLI
 
 ## Shell Configuration
 

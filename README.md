@@ -23,11 +23,29 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - iStat Menus
   - Claude
   - ChatGPT
+  - BetterDisplay
+  - LocalSend
+  - OBS
+  - VLC
+  - Insync
+  - DaisyDisk
+  - Macs Fan Control
+  - Logi Options+
+  - Wispr Flow
+  - TickTick
+  - Maccy
+  - The Unarchiver
+  - Tailscale
+  - Bitwarden CLI
+  - Mole
+  - wimlib
+  - speedtest-cli
 
 - 📞 Communication Tools
   - Discord
   - Slack
   - Microsoft Teams
+  - Telegram
 
 - 💻 Development Tools
   - .NET (Latest LTS version)
@@ -40,10 +58,32 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - Zed
   - Postman
   - Claude Code
+  - Codex CLI
+  - Cursor
+  - Sublime Text
+  - GitHub Desktop
+  - DBeaver
+  - Bruno
+  - RapidAPI
+  - draw.io
+  - Figma
+  - GitHub CLI (gh)
+  - fzf
+  - tmux
+  - lazygit
+  - PowerShell
+  - Rust
+  - uv
+  - pyenv
+  - Python 3.10
+  - minikube
+  - k6
 
 - ☁️ Cloud Tools
   - AWS CLI
   - Azure CLI
+  - aztfexport
+  - Google Cloud CLI
 
 - 🐚 Shell Configurations
   - ZSH with oh-my-zsh
