@@ -3,8 +3,8 @@
 # Mac Setup Script
 # Author: Ynoa Pedro
 # Description: Automated setup script for a macOS development environment
-# Version: 1.2.0
-# Last Updated: October 14, 2026
+# Version: 1.3.0
+# Last Updated: December 8, 2026
 
 set -euo pipefail
 
