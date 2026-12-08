@@ -90,6 +90,8 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - Powerlevel10k theme
   - ZSH Autosuggestions
   - ZSH Syntax Highlighting
+  - Starship
+  - Nerd Fonts: MesloLGS NF, JetBrainsMono Nerd Font
 
 - ⚙️ Git Configuration
   - Optional user identity setup

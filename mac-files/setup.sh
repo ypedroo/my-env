@@ -452,6 +452,11 @@ fi
 
 if should_run 7 && [[ "$INSTALL_SHELL" == true ]]; then
     echo "=== Configuring Shell Environment ==="
+    # Nerd Fonts the prompt and terminal configs rely on:
+    # MesloLGS NF (Powerlevel10k, iTerm2) and JetBrainsMono Nerd Font (Ghostty, VS Code, Zed)
+    install_if_not_exists font-meslo-for-powerlevel10k cask
+    install_if_not_exists font-jetbrains-mono-nerd-font cask
+    install_if_not_exists starship
     configure_shell
     save_progress 7
 elif should_run 7; then

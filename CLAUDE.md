@@ -78,6 +78,7 @@ The setup scripts support selective installation:
 - **Shell**: ZSH with oh-my-zsh framework
 - **Theme**: Powerlevel10k
 - **Plugins**: Autosuggestions, Syntax Highlighting
+- **Fonts**: MesloLGS NF, JetBrainsMono Nerd Font
 
 ## Git Configuration
 
