@@ -20,6 +20,8 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - Obsidian
   - Windows App
   - LazyDocker
+  - Claude
+  - ChatGPT
 
 - 📞 Communication Tools
   - Discord
@@ -37,6 +39,7 @@ A whole bunch of awesome daily drivers for me! Here's a list:
   - Zed
   - Postman
   - OpenCode
+  - Claude Code
 
 - ☁️ Cloud Tools
   - AWS CLI

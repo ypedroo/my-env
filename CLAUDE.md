@@ -59,11 +59,12 @@ The setup scripts support selective installation:
 - Browsers: Chrome, Edge
 - Productivity: Notion, Obsidian, Bitwarden, Raycast, Rectangle, Bartender
 - Utilities: Neofetch, Btop, LazyDocker
+- AI Assistants: Claude, ChatGPT
 
 ### Development Tools
 - IDEs/Editors: VS Code, Neovim, Zed, OpenCode, JetBrains Toolbox
 - Runtimes: .NET LTS, Node.js (via NVM), Python
-- Tools: Docker, Postman, Yarn
+- Tools: Docker, Postman, Yarn, Claude Code
 
 ### Communication Tools
 - Discord, Slack, Microsoft Teams

@@ -366,6 +366,8 @@ if should_run 4 && [[ "$INSTALL_GENERAL" == true ]]; then
     install_if_not_exists windows-app cask
     install_if_not_exists lazydocker
     install_if_not_exists shottr cask
+    install_if_not_exists claude cask
+    install_if_not_exists chatgpt cask
     save_progress 4
 elif should_run 4; then
     save_progress 4
@@ -394,6 +396,7 @@ if should_run 6 && [[ "$INSTALL_DEV" == true ]]; then
     install_if_not_exists postman cask
     install_if_not_exists zed cask
     install_if_not_exists opencode
+    install_if_not_exists claude-code cask
     install_aws_cli
     install_if_not_exists azure-cli
     save_progress 6
